@@ -24,7 +24,7 @@ const PROJECTS = [
     description:
       "A cryptographic key management system for generating, storing, rotating, and revoking keys.",
     tags: ["Cryptography", "Security"],
-    links: { github: "https://github.com/your-username/kms" },
+    // links: { github: "https://github.com/your-username/kms" },
   },
   {
     title: "ML Intrusion Detection System",
@@ -32,7 +32,7 @@ const PROJECTS = [
     description:
       "A machine-learning intrusion detection system that flags suspicious network traffic.",
     tags: ["Machine Learning", "Security", "Python"],
-    links: { github: "https://github.com/your-username/ml-ids" },
+    // links: { github: "https://github.com/your-username/ml-ids" },
   },
   {
     title: "Coffee Shop Finder",
@@ -40,7 +40,7 @@ const PROJECTS = [
     description:
       "A web app for finding nearby coffee shops, built with Next.js, the Google Maps API, and PostgreSQL.",
     tags: ["Next.js", "PostgreSQL", "Google Maps API"],
-    links: { github: "#", demo: "#" },
+    // links: { github: "#", demo: "#" },
   },
   {
     title: "Project FLORA",
@@ -64,7 +64,7 @@ const PROJECTS = [
     description:
       "Built in 36 hours with a team of 4 for the embedded category: a digital pet that uses computer vision to encourage healthy habits.",
     tags: ["Computer Vision", "Embedded", "Hackathon"],
-    links: { devpost: "#" },
+    links: { devpost: "https://devpost.com/software/welk" },
   },
 ];
 
